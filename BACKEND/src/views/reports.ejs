@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Report Selection | DoctorDady</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        html::-webkit-scrollbar {
+            display: none;
+        }
+        body {
+            padding-bottom: 80px;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900">
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200">
+        <div class="flex items-center justify-between px-4 py-4">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-700 flex items-center justify-center">
+                    <span class="text-white font-bold text-xs">DD</span>
+                </div>
+                <span class="text-sm font-semibold text-emerald-700">DOCTORDADY PATHOLOGY</span>
+            </div>
+            <a href="/" class="text-emerald-600 hover:text-emerald-700">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <main class="px-4 py-6">
+        <!-- Hero Section -->
+        <section class="mb-8">
+            <div class="rounded-[28px] bg-gradient-to-r from-emerald-700 to-emerald-600 p-8 text-white">
+                <p class="text-sm uppercase tracking-wider text-emerald-100">REPORT SELECTION</p>
+                <h1 class="mt-4 text-2xl font-bold">Choose the pathology report type</h1>
+                <p class="mt-3 text-sm text-emerald-100">Select the report category you want to analyze. Available options show the best workflow for your test.</p>
+            </div>
+        </section>
+
+        <!-- Report Options -->
+        <section class="space-y-4 mb-8">
+            <!-- CBC - Recommended -->
+            <a href="/api/reports/animia-report" class="block rounded-[24px] border border-emerald-200 bg-white p-6 shadow-sm transition hover:shadow-md active:shadow-none">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase text-emerald-600 tracking-wider">Recommended</p>
+                        <h2 class="mt-3 text-lg font-bold text-slate-900">Complete Blood Count</h2>
+                    </div>
+                    <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center flex-shrink-0">
+                        <span class="font-bold text-emerald-700">CBC</span>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mb-4">Analyze hemoglobin, RBC, WBC, platelets and related CBC values with a clean pathology report interface.</p>
+                <div class="text-sm font-semibold text-emerald-600 flex items-center gap-2">
+                    <span>Instant Result</span>
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </div>
+            </a>
+
+            <!-- LFT - Coming Soon -->
+            <div class="rounded-[24px] border border-slate-200 bg-white p-6 shadow-sm opacity-60">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase text-slate-400 tracking-wider">Coming soon</p>
+                        <h2 class="mt-3 text-lg font-bold text-slate-900">Liver Function Test</h2>
+                    </div>
+                    <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center flex-shrink-0">
+                        <span class="font-bold text-slate-600">LFT</span>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mb-4">A future option to validate liver enzyme values and support medical review.</p>
+                <div class="text-xs text-slate-400">Q1 2026 Development</div>
+            </div>
+
+            <!-- KFT - Coming Soon -->
+            <div class="rounded-[24px] border border-slate-200 bg-white p-6 shadow-sm opacity-60">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase text-slate-400 tracking-wider">Coming soon</p>
+                        <h2 class="mt-3 text-lg font-bold text-slate-900">Kidney Profile</h2>
+                    </div>
+                    <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center flex-shrink-0">
+                        <span class="font-bold text-slate-600">KFT</span>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mb-4">Comprehensive tracking for Urea, Creatinine, and Electrolytes. Currently in clinical pilot phase.</p>
+                <div class="text-xs text-slate-400">In Testing</div>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section class="rounded-[24px] bg-white p-6 shadow-sm mb-8">
+            <div class="flex items-start gap-4">
+                <div class="w-8 h-8 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <span class="text-base font-bold text-emerald-700">✓</span>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900">Clinically Validated Workflows</h3>
+                    <p class="mt-2 text-sm text-slate-600">All report templates are designed following international pathology standards. Our AI-assisted review highlights critical values to ensure no detail is overlooked by the clinical practitioner.</p>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-xs bg-emerald-50 text-emerald-700 px-3 py-1.5 rounded-full font-semibold">ISO Certified</span>
+                        <span class="text-xs bg-emerald-50 text-emerald-700 px-3 py-1.5 rounded-full font-semibold">HIPAA Compliant</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200">
+        <div class="flex items-center justify-around h-20">
+            <a href="/" class="flex flex-col items-center justify-center gap-1 flex-1 h-full text-slate-400 hover:text-emerald-700">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                <span class="text-xs font-semibold">Home</span>
+            </a>
+            <a href="/api/reports" class="flex flex-col items-center justify-center gap-1 flex-1 h-full text-emerald-700">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75-3.54L6 15h12z"/></svg>
+                <span class="text-xs font-semibold">Reports</span>
+            </a>
+            <button onclick="alert('Clinic feature coming soon')" class="flex flex-col items-center justify-center gap-1 flex-1 h-full text-slate-400 hover:text-emerald-700">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>
+                <span class="text-xs font-semibold">Clinic</span>
+            </button>
+            <button onclick="alert('Profile feature coming soon')" class="flex flex-col items-center justify-center gap-1 flex-1 h-full text-slate-400 hover:text-emerald-700">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                <span class="text-xs font-semibold">Profile</span>
+            </button>
+        </div>
+    </nav>
+</body>
+</html>
